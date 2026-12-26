@@ -16,7 +16,7 @@ public class MainActivity extends AppCompatActivity {
     private TextView tvConsole;
     private EditText etCmd;
     private ScrollView scrollView;
-    private Process qemuProcess;
+    private java.lang.Process qemuProcess;
     private OutputStream processInput;
     private UsbManager usbManager;
 
