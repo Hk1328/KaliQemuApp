@@ -1,0 +1,5 @@
+Kali dragon launcher artwork
+
+Source: Orchis GTK Theme, src/gnome-shell/activities/activities-kali.svg
+https://github.com/vinceliuice/Orchis-theme/blob/master/src/gnome-shell/activities/activities-kali.svg
+License: GNU General Public License v3.0; see GPL-3.0.txt in this directory.
